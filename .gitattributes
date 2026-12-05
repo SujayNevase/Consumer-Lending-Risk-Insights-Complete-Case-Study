@@ -1,0 +1,6 @@
+data/raw/credit_risk_applicants.csv filter=lfs diff=lfs merge=lfs -text
+data/raw/credit_risk_previous_loans.csv filter=lfs diff=lfs merge=lfs -text
+data/processed/credit_risk_applicants_cleaned.csv filter=lfs diff=lfs merge=lfs -text
+*.pdf binary
+*.png binary
+*.pptx binary
